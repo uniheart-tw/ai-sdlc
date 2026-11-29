@@ -394,4 +394,5 @@ ai-sdlc/
 | 展示完怎麼回到初始狀態 | 本文「安裝設定」第 9 步「版控管理」 |
 | API-First 開發流程與工具鏈 | [docs/api/API_FIRST_WORKFLOW.md](./docs/api/API_FIRST_WORKFLOW.md) |
 | API 端點文件怎麼寫 | [docs/api/API_REFERENCE_TEMPLATE.md](./docs/api/API_REFERENCE_TEMPLATE.md)、[docs/api/RESPONSE_CONVENTIONS.md](./docs/api/RESPONSE_CONVENTIONS.md) |
+| EZ-Deploy 純 HTML 技術棧的開發指引（不用框架、不用後端） | [ez-deploy-pure-html-agent.md](./ez-deploy-pure-html-agent.md) |
 | 專案背景與規則（給 AI 讀） | [agent.md](./agent.md) |
